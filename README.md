@@ -58,7 +58,7 @@ This adds those silly characters from Touhou to Lego Battles. The mod simly adds
 ## Cirno
 <img width="48" height="48" alt="cir" src="https://github.com/user-attachments/assets/f370e32d-58bf-4a32-9bb3-16c04f1a9c88" />
 
-### WARNING!!! She flies
+#### WARNING!!! She flies
 
 - COST: 750
 - HEALTH: 800
